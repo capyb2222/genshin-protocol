@@ -1,6 +1,6 @@
 # Genshin Impact protocol buffers (original from kitkat)
 
-7.1 nameTranslation.txt is really early, so many names are wrong. You can find the original proto from kitkat here! [proto](https://gitlab.com/kitkat-multiverse/genshin-protocol)
+- Supports: 5.8-7.1
 
 # Disclaimer
 This project is an unofficial, fan-made repository and is not affiliated with, endorsed by, or sponsored by miHoYo / HoYoverse.
@@ -8,3 +8,7 @@ All game content, including but not limited to assets, data structures, and prot
 
 The purpose of this repository is educational and research-focused, such as reverse engineering and understanding networking protocols.
 No proprietary assets are redistributed, and no commercial use is intended.
+
+# Credits <3
+- kitkat's [proto](https://gitlab.com/kitkat-multiverse/genshin-protocol)!
+- Terax for nt!
