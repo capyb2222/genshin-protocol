@@ -12,3 +12,7 @@ No proprietary assets are redistributed, and no commercial use is intended.
 # Credits <3
 - kitkat's [proto](https://gitlab.com/kitkat-multiverse/genshin-protocol)!
 - Terax for nt!
+
+# Note
+
+If you use code from this project that added by me, please credit [capyb22222](https://github.com/capyb22222) somewhere in your project, otherwise, all credits belong to the original owner!
