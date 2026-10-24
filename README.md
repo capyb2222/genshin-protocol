@@ -15,4 +15,4 @@ No proprietary assets are redistributed, and no commercial use is intended.
 
 # Note
 
-If you use code from this project that added by me, please credit [capyb22222](https://github.com/capyb22222) somewhere in your project, otherwise, all credits belong to the original owner!
+If you use code from this project that added by me, please credit [CapyTeam](https://codeberg.org/CapyTeam) somewhere in your project, otherwise, all credits belong to the original owner!
